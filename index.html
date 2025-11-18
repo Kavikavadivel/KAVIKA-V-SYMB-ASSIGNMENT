@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLATTY WEBPAGE</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght=300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght[300;400;500]&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="section-wrapper hero-wrapper">
+        
+        <header class="header">
+            <div class="logo">FLATTY</div>
+            <div class="member-check">Already a member?</div>
+        </header>
+
+        <main class="main-content">
+            
+            <section class="text-section">
+                <h1 class="headline">Make your landing page look really good.</h1>
+                
+                <form class="cta-form" aria-labelledby="headline-id-hero">
+                    <label for="email-input-hero" class="visually-hidden">Enter your email address</label>
+                    <input type="email" id="email-input-hero" placeholder="Enter your email address" aria-label="Enter your email address" required>
+                    <button type="submit" class="invite-button">Invite Me!</button>
+                </form>
+            </section>
+
+            <section class="image-section">
+                <img 
+                    src="image.png" 
+                    alt="Hand touching a smartphone screen, flat design illustration"
+                    class="main-illustration"
+                >
+            </section>
+        </main>
+    </div>
+    
+    <div class="section-wrapper features-wrapper">
+        <header class="page-header">
+            <h1>Your Landing Page <br>Looks Wonderful Now.</h1>
+        </header>
+
+        <p class="description">
+            It is a long established fact that a reader will be <br>
+            distracted by the readable content of a page when <br>
+            looking at its layout.
+        </p>
+
+        <section class="feature-cards">
+            
+            <article class="feature-card">
+                <div class="icon-placeholder chrome-icon" aria-hidden="true">
+                    <div class="outer-ring"><div class="inner-circle"></div><div class="quadrant red"></div><div class="quadrant green"></div><div class="quadrant yellow"></div></div>
+                </div>
+                <h3 class="feature-title">1 - Browser Compatibility</h3>
+                <p class="feature-text">
+                    Lorem Ipsum is simply dummy text of the printing and 
+                    typesetting industry. Lorem Ipsum has been the 
+                    industry's standard dummy text ever.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="icon-placeholder envelope-icon" aria-hidden="true">
+                    <div class="envelope-back"></div><div class="envelope-top"></div><div class="envelope-letter"></div>
+                </div>
+                <h3 class="feature-title">2 - Email Campaigns</h3>
+                <p class="feature-text">
+                    Lorem Ipsum is simply dummy text of the printing and 
+                    typesetting industry. Lorem Ipsum has been the 
+                    industry's standard dummy text ever.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="icon-placeholder document-icon" aria-hidden="true">
+                    <div class="document-base"><div class="lines line-1"></div><div class="lines line-2"></div><div class="lines line-3"></div></div>
+                </div>
+                <h3 class="feature-title">3 - Gather Your Notes</h3>
+                <p class="feature-text">
+                    Lorem Ipsum is simply dummy text of the printing and 
+                    typesetting industry. Lorem Ipsum has been the 
+                    industry's standard dummy text ever.
+                </p>
+            </article>
+        </section>
+    </div>
+
+    <div class="section-wrapper team-wrapper">
+        
+        <div class="top-cta-form-wrapper">
+             <form class="top-cta-form" aria-labelledby="headline-id-team">
+                <label for="email-input-team" class="visually-hidden">Enter your email address</label>
+                <input type="email" id="email-input-team" placeholder="Enter your email address" aria-label="Enter your email address" required>
+                <button type="submit" class="invite-button team-button">Invite Me!</button>
+            </form>
+        </div>
+
+        
+
+
+    
+    <style>
+        /* BASIC RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* Background Color: Exact Light Grey from the reference image (#f8f8f8) */
+            background-color: #f8f8f8; 
+            font-family: 'Open Sans', 'Helvetica Neue', Arial, sans-serif;
+            color: #333; /* Dark text color */
+        }
+
+        /* Center Section Container */
+        .center-section {
+            display: flex;
+            justify-content: center;
+            min-height: 100vh; /* Full screen height */
+            padding: 60px 20px;
+            text-align: center; /* Center align all block content */
+        }
+
+        .content-container {
+            max-width: 700px; /* Content width restriction as seen in the image */
+            width: 100%;
+        }
+
+        /* Header Styles */
+        .page-header {
+            padding-bottom: 50px;
+        }
+
+        .main-title {
+            font-size: 38px;
+            font-weight: 400; /* Regular weight */
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #555; 
+        }
+
+        .subtitle {
+            font-size: 16px;
+            font-weight: 300; /* Lighter weight */
+            color: #888; 
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Phone Illustration Area */
+        .illustration-area {
+            padding-bottom: 50px;
+        }
+
+        .phone-illustration {
+            max-width: 200px; 
+            height: auto; 
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Bottom Form and Separator Line */
+        .bottom-form-area {
+            padding-top: 50px;
+            border-top: 1px solid #e0e0e0; /* The thin separator line */
+            width: 100%;
+        }
+
+        .email-form-bottom {
+            display: flex;
+            justify-content: center; /* Center the form elements */
+            gap: 0; 
+            align-items: center;
+            padding: 30px 0;
+        }
+
+        /* Input and Button Styles (Adhe orange and flat design) */
+        .email-input-bottom {
+            padding: 12px 15px; 
+            font-size: 14px;
+            border: 1px solid #ddd;
+            border-right: none; /* Remove border between input and button */
+            border-radius: 4px 0 0 4px; 
+            background-color: white;
+            width: 220px; 
+            color: #333;
+        }
+
+        .invite-button-bottom {
+            background-color: #f7a049; 
+            color: white;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px 20px; 
+            border: none;
+            border-radius: 0 4px 4px 0; 
+            cursor: pointer;
+            box-shadow: 0 3px 0 #e08e40; 
+            transition: all 0.2s;
+        }
+
+        .invite-button-bottom:hover {
+            background-color: #e08e40;
+            transform: translateY(1px);
+            box-shadow: 0 2px 0 #e08e40;
+        }
+
+        /* Responsiveness */
+        @media (max-width: 600px) {
+            .center-section {
+                padding: 40px 10px;
+            }
+            .main-title {
+                font-size: 32px;
+            }
+            .email-form-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .email-input-bottom, .invite-button-bottom {
+                width: 100%;
+                max-width: 250px;
+                border-radius: 4px; 
+                border-right: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+    
+    <div class="center-section">
+        <div class="content-container">
+            
+            
+            <header class="page-header">
+                <h1 class="main-title">Flatty is for Everyone.</h1>
+                <p class="subtitle">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+            </header>
+
+            <div class="illustration-area">
+                <img src="Gemini_Generated_Image_z38ufkz38ufkz38u.png" 
+                     alt="Smartphone with colorful flat app icons" 
+                     class="phone-illustration">
+            </div>
+            
+            <div class="bottom-form-area">
+                <form class="email-form-bottom">
+                    <input type="email" placeholder="Enter your email address" class="email-input-bottom">
+                    <button type="submit" class="invite-button-bottom">Invite Me!</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+     
+
+    <main>
+        <section class="team-section">
+            <div class="container">
+                <h2>Our Awesome Team.</h2>
+                <h1>Design Lovers.</h1>
+                <p class="subtitle">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+
+                <div class="team-members">
+                    <article class="member-card" aria-labelledby="member1-name">
+                        <img src="michael.png" alt="Michael Robson" class="member-photo">
+                        <h3 id="member1-name">Michael Robson</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Phone Michael Robson"><i class="icon-phone"></i></a>
+                            <a href="#" aria-label="Email Michael Robson"><i class="icon-mail"></i></a>
+                            <a href="#" aria-label="Twitter Michael Robson"><i class="icon-twitter"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="member-card" aria-labelledby="member2-name">
+                        <img src="peta.png" alt="Pete Ford" class="member-photo">
+                        <h3 id="member2-name">Pete Ford</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Phone Pete Ford"><i class="icon-phone"></i></a>
+                            <a href="#" aria-label="Email Pete Ford"><i class="icon-mail"></i></a>
+                            <a href="#" aria-label="Twitter Pete Ford"><i class="icon-twitter"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="member-card" aria-labelledby="member3-name">
+                        <img src="anga.png" alt="Angelica Finning" class="member-photo">
+                        <h3 id="member3-name">Angelica Finning</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Phone Angelica Finning"><i class="icon-phone"></i></a>
+                            <a href="#" aria-label="Email Angelica Finning"><i class="icon-mail"></i></a>
+                            <a href="#" aria-label="Twitter Angelica Finning"><i class="icon-twitter"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom-invite">
+            <div class="invite-form-container">
+                <label for="email-bottom" class="sr-only">Enter your email address</label>
+                <input type="email" id="email-bottom" placeholder="Enter your email address">
+                <button type="submit" class="invite-button">Invite Me!</button>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <form class="contact-form" aria-label="Contact Form">
+                    <label for="name" class="sr-only">Your Name</label>
+                    <input type="text" id="name" placeholder="Your Name" required aria-required="true">
+
+                    <label for="email-contact" class="sr-only">Your Email</label>
+                    <input type="email" id="email-contact" placeholder="Your Email" required aria-required="true">
+
+                    <label for="subject" class="sr-only">Subject</label>
+                    <input type="text" id="subject" placeholder="Subject" required aria-required="true">
+
+                    <label for="message" class="sr-only">Your Message</label>
+                    <textarea id="message" rows="7" placeholder="Your Message" required aria-required="true"></textarea>
+
+                    <button type="submit" class="send-message-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .icon-phone::before { content: "\260E"; } /* ☎ */
+        .icon-mail::before { content: "\2709"; } /* ✉ */
+        .icon-twitter::before { content: "\1F426"; } /* 🐦 (Represents a small bird/twitter logo) */
+        /* Note: For professional use, replace these with proper icon fonts/SVGs. */
+    </style>
+        
+</body>
+</html>

@@ -1,0 +1,713 @@
+--- BASE STYLES ---
+body {
+    font-family: 'Open Sans', 'Roboto', sans-serif; 
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-wrapper {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* --- SECTION 1: BLUE HERO STYLES (.hero-wrapper) --- */
+
+.hero-wrapper {
+    background-color: #4a90e2; 
+    color: white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.member-check {
+    font-size: 14px;
+    opacity: 0.8; 
+}
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    gap: 50px; 
+    align-items: center;
+    justify-content: center; 
+    padding: 40px;
+    padding-bottom: 120px; 
+    min-height: 500px;
+}
+
+.text-section {
+    max-width: 500px;
+    flex-shrink: 0; 
+}
+
+.headline {
+    font-size: 48px;
+    font-weight: 300; 
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.cta-form {
+    display: flex;
+    width: 100%; 
+    max-width: 500px; 
+    align-items: center;
+}
+
+#email-input-hero {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 4px 0 0 4px; 
+    font-size: 16px;
+    flex-grow: 1; 
+    box-sizing: border-box;
+    color: #333; 
+    opacity: 0.8;
+}
+
+.invite-button {
+    padding: 15px 30px;
+    background-color: #f5a623; /* Orange */
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); 
+    min-width: 120px;
+    min-height: 48px;
+    transition: background-color 0.3s;
+}
+.invite-button:hover {
+    background-color: #e59494; 
+}
+
+.image-section {
+    position: relative;
+    width: 450px; 
+    height: 450px; 
+    overflow: hidden; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-illustration {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    margin: auto; 
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* --- SECTION 2: GRAY FEATURES STYLES (.features-wrapper) --- */
+/* ---------------------------------------------------------------------- */
+
+.features-wrapper {
+    background-color: #f7f7f7; 
+    color: #444444;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-header h1 {
+    font-size: 36px;
+    font-weight: 300; 
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #777777;
+    margin-bottom: 60px;
+}
+
+.feature-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    margin-top: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.feature-card {
+    flex: 1 1 30%; 
+    max-width: 350px;
+    min-width: 250px; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.feature-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555555;
+    margin: 20px 0 15px;
+}
+
+.feature-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777777;
+}
+
+/* Icon Styles (Pure CSS Replication) */
+.icon-placeholder { width: 100px; height: 100px; margin: 0 auto; position: relative; border-radius: 50%; }
+.chrome-icon { border-radius: 0; overflow: hidden; }
+.outer-ring { width: 100%; height: 100%; position: relative; border-radius: 50%; border: 10px solid #aaaaaa; box-sizing: border-box; }
+.inner-circle { width: 30px; height: 30px; background-color: #4285F4; border: 5px solid #ffffff; border-radius: 50%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 2; }
+.quadrant { position: absolute; width: 50%; height: 50%; transform-origin: 100% 100%; }
+.quadrant.red { background-color: #EA4335; top: 0; left: 50%; transform: rotate(-120deg) skewX(30deg); }
+.quadrant.green { background-color: #34A853; bottom: 0; left: 0; transform: rotate(60deg) skewX(30deg); }
+.quadrant.yellow { background-color: #FBBC05; top: 0; left: 0; transform: rotate(0deg) skewX(30deg); }
+.envelope-icon { border-radius: 0; background-color: #FFFFFF; border: 1px solid #ddd; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.envelope-back { width: 100%; height: 70%; background-color: #F44336; position: absolute; bottom: 0; }
+.envelope-top { width: 100%; height: 50%; background-color: #E57373; position: absolute; top: 0; clip-path: polygon(0 0, 100% 0, 50% 100%); z-index: 2; }
+.envelope-letter { width: 80%; height: 50%; background-color: white; position: absolute; top: 15%; left: 10%; border-radius: 3px; z-index: 1; }
+.document-icon { border-radius: 5px; background-color: #FFEB3B; box-shadow: 0 2px 5px rgba(0,0,0,0.1); width: 80px; height: 100px; position: relative; border: 1px solid #e0e0e0; }
+.document-base { padding: 15px; padding-top: 30px; }
+.lines { background-color: #ffffff; height: 8px; margin-bottom: 8px; border-radius: 2px; }
+.line-1 { width: 70%; }
+.line-2 { width: 90%; }
+.line-3 { width: 60%; }
+
+
+/* ---------------------------------------------------------------------- */
+/* --- SECTION 3: TEAM SECTION STYLES (.team-wrapper) --- */
+/* ---------------------------------------------------------------------- */
+
+.team-wrapper {
+    background-color: #f7f7f7; 
+    color: #444444;
+    text-align: center;
+    padding: 0 20px 80px 20px; 
+}
+
+/* Top CTA Form (Team Section) - Includes the required borders/lines */
+.top-cta-form-wrapper {
+    padding-top: 50px; 
+    margin-bottom: 50px;
+    
+    /* LINES/BORDERS ADDED HERE (Matches image_981a9e.png) */
+    border-top: 1px solid #e0e0e0; 
+    border-bottom: 1px solid #e0e0e0; 
+    padding-top: 20px; 
+    padding-bottom: 20px; 
+}
+
+.top-cta-form {
+    display: flex;
+    justify-content: center;
+    max-width: 500px; 
+    margin: 0 auto;
+}
+
+#email-input-team {
+    padding: 15px 20px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 4px 0 0 4px; 
+    font-size: 16px;
+    flex-grow: 1; 
+    box-sizing: border-box;
+    color: #333; 
+}
+
+.team-button {
+    border-radius: 0 4px 4px 0;
+    box-shadow: none; 
+}
+
+.team-header h1 {
+    font-size: 36px;
+    font-weight: 300; 
+    margin-bottom: 20px;
+    color: #333333;
+    line-height: 1.2;
+}
+
+.team-description {
+    margin-bottom: 60px;
+}
+
+/* Team Cards Layout */
+.team-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+}
+
+.team-member-card {
+    flex: 1 1 30%;
+    max-width: 300px;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.member-name {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+.member-bio {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    /* Placeholder styles for the icons */
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 18px;
+    color: #999;
+}
+
+/* Bottom divider for the section */
+.bottom-divider {
+    width: 80%;
+    max-width: 900px;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 40px auto 0 auto;
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* --- RESPONSIVE ADJUSTMENTS --- */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 992px) {
+    /* Blue Hero Stacking */
+    .main-content { flex-direction: column; text-align: center; padding: 20px; padding-bottom: 60px; }
+    .text-section { max-width: 100%; margin-bottom: 30px; }
+    .headline { font-size: 36px; }
+    .cta-form { flex-direction: column; align-items: stretch; max-width: 350px; margin: 0 auto; }
+    #email-input-hero, .cta-form .invite-button { width: 100%; min-width: unset; border-radius: 4px; margin-bottom: 10px; }
+    .image-section { width: 300px; height: 350px; margin: 0 auto; }
+    
+    /* Gray/Team Section Top Form Stacking */
+    .top-cta-form-wrapper { width: 100%; padding-left: 0; padding-right: 0; }
+    .top-cta-form { flex-direction: column; align-items: stretch; max-width: 350px; margin: 0 auto; padding: 0 20px; }
+    #email-input-team { width: 100%; min-width: unset; border-radius: 4px; margin-bottom: 10px; border-right: 1px solid #ccc; }
+    .team-button { width: 100%; min-width: unset; border-radius: 4px; margin-bottom: 10px; }
+}
+
+@media (max-width: 768px) {
+    /* Stack team cards on tablets/smaller devices */
+    .team-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .team-member-card {
+        max-width: 80%;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    /* Features Section Stacking */
+    .feature-cards { flex-direction: column; align-items: center; }
+    .feature-card { max-width: 80%; margin-bottom: 40px; }
+}
+
+/* Utility Class for Accessibility */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+
+/* --- SECTION 1: BLUE HERO STYLES (.hero-wrapper) --- */
+
+/* ... (Styles for .hero-wrapper and .header remain the same) ... */
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    gap: 50px; 
+    
+    /* Ensures both left and right columns are centered vertically */
+    align-items: center; 
+    
+    /* Spreads the content slightly more to match the wide layout of the reference image */
+    justify-content: space-evenly; 
+    
+    padding: 40px;
+    padding-bottom: 120px; 
+    min-height: 500px;
+}
+
+.text-section {
+    max-width: 500px;
+    /* Ensure this section is vertically centered with the image */
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    flex-shrink: 0; 
+}
+
+/* ... (Headline and CTA Form styles remain the same) ... */
+
+/* Image Section - Illustration Positioning (Phone Centering) */
+.image-section {
+    position: relative;
+    width: 450px; 
+    height: 450px; 
+    overflow: hidden; 
+    
+    /* Ensure the phone image is centered within its right column */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; 
+}
+
+/* ... (Rest of CSS remains the same) ... */
+
+/* --- SECTION 1: BLUE HERO STYLES (.hero-wrapper) --- */
+
+/* ... (Styles for .hero-wrapper and .header remain the same) ... */
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    gap: 50px; 
+    
+    /* Ensures both left and right columns are centered vertically */
+    align-items: center; 
+    
+    /* Spreads the content slightly more to match the wide layout of the reference image */
+    justify-content: space-evenly; 
+    
+    padding: 40px;
+    padding-bottom: 120px; 
+    min-height: 500px;
+}
+
+.text-section {
+    max-width: 500px;
+    /* Ensure this section is vertically centered with the image */
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    flex-shrink: 0; 
+}
+
+/* ... (Headline and CTA Form styles remain the same) ... */
+
+/* Image Section - Illustration Positioning (Phone Centering) */
+.image-section {
+    position: relative;
+    width: 450px; 
+    height: 450px; 
+    overflow: hidden; 
+    
+    /* Ensure the phone image is centered within its right column */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; 
+}
+
+/* ... (Rest of CSS remains the same) ... */
+
+
+/* --- SECTION 1: BLUE HERO STYLES (.hero-wrapper) --- */
+
+.main-content {
+    /* KEY: Makes the children (text-section and image-section) sit side-by-side */
+    display: flex; 
+    
+    /* KEY: Vertically centers the text block and the image block relative to each other */
+    align-items: center; 
+    
+    /* Pushes content away from the edges for wide screens */
+    justify-content: space-evenly; 
+    
+    gap: 50px; 
+    padding: 40px;
+    padding-bottom: 120px; 
+    min-height: 500px;
+}
+
+.text-section {
+    max-width: 500px;
+    flex-shrink: 0; 
+}
+
+/* The Input and Button are already side-by-side within the .cta-form */
+.cta-form {
+    display: flex;
+    width: 100%; 
+    max-width: 500px; 
+    align-items: center;
+}
+
+/* Image Section - Illustration Positioning */
+.image-section {
+    position: relative;
+    width: 450px; 
+    height: 450px; 
+    overflow: hidden; 
+    /* Ensures the image itself is centered within its right column */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; 
+}
+
+/* --- Variables and General Reset --- */
+:root {
+    --primary-text-color: #333;
+    --secondary-text-color: #555;
+    --light-bg-color: #f5f5f5; /* Light grey background */
+    --form-bg-color: #ffffff;
+    --button-color: #f7a54a; /* Orange button */
+    --button-hover-color: #e69439;
+    --icon-color: #4a90e2; /* Blue icon color */
+    --border-color: #ddd;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--primary-text-color);
+    background-color: var(--form-bg-color); /* Main background is white/light */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Visually hidden utility for screen readers (sr-only) */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* --- Header Invite Section --- */
+.header-invite, .bottom-invite {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.invite-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 450px;
+    margin: 0 auto;
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.invite-form-container input[type="email"] {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: none;
+    font-size: 16px;
+    
+    outline: none;
+}
+
+.invite-button {
+    background-color: var(--button-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    min-width: 120px;
+    min-height: 48px;
+    transition: background-color 0.2s;
+}
+
+.invite-button:hover {
+    background-color: var(--button-hover-color);
+}
+
+/* --- Team Section --- */
+.team-section {
+    background-color: var(--light-bg-color);
+    padding: 60px 0;
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.team-section h2 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: var(--secondary-text-color);
+}
+
+.team-section h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--primary-text-color);
+}
+
+.subtitle {
+    font-size: 16px;
+    color: var(--secondary-text-color);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.team-members {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.member-card {
+    flex-basis: 300px; /* Base size for members */
+    padding: 20px;
+}
+
+.member-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid var(--light-bg-color); /* To match the slightly separated look */
+}
+
+.member-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.member-card p {
+    font-size: 14px;
+    color: var(--secondary-text-color);
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    color: var(--icon-color);
+    font-size: 18px;
+    margin: 0 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* --- Contact Us Section --- */
+.contact-section {
+    padding: 50px 0 80px 0;
+    text-align: center;
+    background-color: var(--form-bg-color);
+}
+
+.contact-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: var(--primary-text-color);
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--icon-color);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.send-message-button {
+    background-color: var(--button-color);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.send-message-button:hover {
+    background-color: var(--button-hover-color);
+}
